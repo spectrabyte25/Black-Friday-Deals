@@ -97,6 +97,7 @@ Once configured, every change merged into `master` rebuilds and publishes the st
 | 💰 | [AppCatalystRN](https://appcatalystrn.com/) | React Native/Expo Cross Platform Starter Kit | **20% OFF**, code **BLACKFRIDAY25** (Nov 19 to Dec 31) |
 | 💸 | [CodexUse](https://codexuse.com/?utm_source=mrsbf) | Desktop companion for the Codex CLI—switch profiles instantly, reopen chats by project, see live rate-limit telemetry, and manage MCP servers without JSON edits. | **50% OFF** lifetime license with code **BLACKFRIDAY2025** |
 | 💰 | [shadcn/studio](https://shadcnstudio.com) | Fully customizable shadcn ui Components, Blocks, Figma UI Kit, MCP, Templates and AI Powered Theme Generator | Flat 30% OFF with code **BFCM30SS** | Ends Dec 2 |
+| 💰 | [Crawlbase CyberWeek](https://crawlbase.com/signup?utm_source=Github&utm_campaign=cyberweek_2025) | Web scraping, crawling, proxy management, and data extraction tools for developers | **15 Percent OFF** with code **CRAWL15** (Valid until Dec 2, 2025) |
 
 ⬆️ | [Go to Top](#table-of-contents)
 
